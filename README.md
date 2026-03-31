@@ -24,5 +24,5 @@ This project uses Machine Learning to detect whether a message is Spam or Not Sp
 - Shows accuracy of the model
 - Predicts whether a message is spam or not
 
-## 📁 Dataset
+##  Dataset
 SMS Spam Collection Dataset (Kaggle)
